@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights (auto-downloaded by Ultralytics on first run)
+weights/*.pt
+*.pt
+*.engine
+
+# Runtime output
+logs/
+output.avi
+*.avi
